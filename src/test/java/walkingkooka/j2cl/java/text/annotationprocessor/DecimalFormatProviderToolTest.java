@@ -34,7 +34,8 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
 
     @Test
     public void testENAU() throws IOException {
-        this.generateAndCheck("en-AU",
+        this.generateAndCheck(
+                "en-AU",
                 "// locales=en-AU\n" +
                         "//   \n" +
                         "//   Currency decimalSeparatorAlwaysShown=false\n" +
@@ -119,12 +120,14 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
                         "//   \n" +
                         "\n" +
                         "\n" +
-                        "1,1,en-AU,03,12,2,2147483647,1,1,-$,,0,¤#\\,##0.00,$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,#\\,##0%,,%,HALF_EVEN");
+                        "1,1,en-AU,03,12,2,2147483647,1,1,-$,,0,\"¤#,##0.00\",$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,\"#,##0%\",,%,HALF_EVEN"
+        );
     }
 
     @Test
     public void testENAUENNZ() throws IOException {
-        this.generateAndCheck("en-AU,en-NZ",
+        this.generateAndCheck(
+                "en-AU,en-NZ",
                 "// locales=en-AU, en-NZ\n" +
                         "//   \n" +
                         "//   Currency decimalSeparatorAlwaysShown=false\n" +
@@ -209,12 +212,14 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
                         "//   \n" +
                         "\n" +
                         "\n" +
-                        "1,2,en-AU,en-NZ,03,12,2,2147483647,1,1,-$,,0,¤#\\,##0.00,$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,#\\,##0%,,%,HALF_EVEN");
+                        "1,2,en-AU,en-NZ,03,12,2,2147483647,1,1,-$,,0,\"¤#,##0.00\",$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,\"#,##0%\",,%,HALF_EVEN"
+        );
     }
 
     @Test
     public void testFRFR() throws IOException {
-        this.generateAndCheck("fr-FR",
+        this.generateAndCheck(
+                "fr-FR",
                 "// locales=fr-FR\n" +
                         "//   \n" +
                         "//   Currency decimalSeparatorAlwaysShown=false\n" +
@@ -299,12 +304,14 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
                         "//   \n" +
                         "\n" +
                         "\n" +
-                        "1,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,#\\,##0.00 ¤,, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,#\\,##0 %,, %,HALF_EVEN");
+                        "1,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,\"#,##0.00 ¤\",, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,\"#,##0 %\",, %,HALF_EVEN"
+        );
     }
 
     @Test
     public void testFRFRFRCA() throws IOException {
-        this.generateAndCheck("fr-FR,fr-CA",
+        this.generateAndCheck(
+                "fr-FR,fr-CA",
                 "// locales=fr-CA\n" +
                         "//   \n" +
                         "//   Currency decimalSeparatorAlwaysShown=false\n" +
@@ -471,12 +478,14 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
                         "//   \n" +
                         "\n" +
                         "\n" +
-                        "2,1,fr-CA,03,12,2,2147483647,1,1,-, $,0,#\\,##0.00 ¤,, $,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,#\\,##0 %,, %,HALF_EVEN,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,#\\,##0.00 ¤,, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,#\\,##0 %,, %,HALF_EVEN");
+                        "2,1,fr-CA,03,12,2,2147483647,1,1,-, $,0,\"#,##0.00 ¤\",, $,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,\"#,##0 %\",, %,HALF_EVEN,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,\"#,##0.00 ¤\",, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,\"#,##0 %\",, %,HALF_EVEN"
+        );
     }
 
     @Test
     public void testENAUFRFR() throws IOException {
-        this.generateAndCheck("en-AU,fr-FR",
+        this.generateAndCheck(
+                "en-AU,fr-FR",
                 "// locales=en-AU\n" +
                         "//   \n" +
                         "//   Currency decimalSeparatorAlwaysShown=false\n" +
@@ -643,7 +652,8 @@ public final class DecimalFormatProviderToolTest extends ProviderToolTestCase<De
                         "//   \n" +
                         "\n" +
                         "\n" +
-                        "2,1,en-AU,03,12,2,2147483647,1,1,-$,,0,¤#\\,##0.00,$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,#\\,##0%,,%,HALF_EVEN,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,#\\,##0.00 ¤,, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,#\\,##0,,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,#\\,##0.###,,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,#\\,##0 %,, %,HALF_EVEN");
+                        "2,1,en-AU,03,12,2,2147483647,1,1,-$,,0,\"¤#,##0.00\",$,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-,%,0,\"#,##0%\",,%,HALF_EVEN,1,fr-FR,03,12,2,2147483647,1,1,-, €,0,\"#,##0.00 ¤\",, €,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,1,-,,1,\"#,##0\",,,HALF_EVEN,03,13,0,2147483647,1,1,-,,0,\"#,##0.###\",,,HALF_EVEN,03,10,0,2147483647,1,100,-, %,0,\"#,##0 %\",, %,HALF_EVEN"
+        );
     }
 
     // locales=uz-Cyrl-UZ
