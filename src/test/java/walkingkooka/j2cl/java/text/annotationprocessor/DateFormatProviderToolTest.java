@@ -36,7 +36,8 @@ public final class DateFormatProviderToolTest extends ProviderToolTestCase<DateF
 
     @Test
     public void testENAU() throws IOException {
-        this.generateAndCheck("en-AU",
+        this.generateAndCheck(
+                "en-AU",
                 "// locales=en-AU\n" +
                         "// \n" +
                         "//   DateInstance SHORT pattern=d/M/yy\n" +
@@ -65,12 +66,14 @@ public final class DateFormatProviderToolTest extends ProviderToolTestCase<DateF
                         "//   TimeInstance FULL pattern=h:mm:ss a zzzz\n" +
                         "\n" +
                         "\n" +
-                        "1,1,en-AU,d/M/yy,d MMM y,d MMMM y,EEEE\\, d MMMM y,d/M/yy\\, h:mm a,d/M/yy\\, h:mm:ss a,d/M/yy\\, h:mm:ss a z,d/M/yy\\, h:mm:ss a zzzz,d MMM y\\, h:mm a,d MMM y\\, h:mm:ss a,d MMM y\\, h:mm:ss a z,d MMM y\\, h:mm:ss a zzzz,d MMMM y\\, h:mm a,d MMMM y\\, h:mm:ss a,d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,EEEE\\, d MMMM y\\, h:mm a,EEEE\\, d MMMM y\\, h:mm:ss a,EEEE\\, d MMMM y 'at' h:mm:ss a z,EEEE\\, d MMMM y 'at' h:mm:ss a zzzz,h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz");
+                        "1,1,en-AU,d/M/yy,d MMM y,d MMMM y,\"EEEE, d MMMM y\",\"d/M/yy, h:mm a\",\"d/M/yy, h:mm:ss a\",\"d/M/yy, h:mm:ss a z\",\"d/M/yy, h:mm:ss a zzzz\",\"d MMM y, h:mm a\",\"d MMM y, h:mm:ss a\",\"d MMM y, h:mm:ss a z\",\"d MMM y, h:mm:ss a zzzz\",\"d MMMM y, h:mm a\",\"d MMMM y, h:mm:ss a\",d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,\"EEEE, d MMMM y, h:mm a\",\"EEEE, d MMMM y, h:mm:ss a\",\"EEEE, d MMMM y 'at' h:mm:ss a z\",\"EEEE, d MMMM y 'at' h:mm:ss a zzzz\",h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz"
+        );
     }
 
     @Test
     public void testENAUENNZ() throws IOException {
-        this.generateAndCheck("en-AU,en-NZ",
+        this.generateAndCheck(
+                "en-AU,en-NZ",
                 "// locales=en-AU\n" +
                         "// \n" +
                         "//   DateInstance SHORT pattern=d/M/yy\n" +
@@ -125,7 +128,8 @@ public final class DateFormatProviderToolTest extends ProviderToolTestCase<DateF
                         "//   TimeInstance FULL pattern=h:mm:ss a zzzz\n" +
                         "\n" +
                         "\n" +
-                        "2,1,en-AU,d/M/yy,d MMM y,d MMMM y,EEEE\\, d MMMM y,d/M/yy\\, h:mm a,d/M/yy\\, h:mm:ss a,d/M/yy\\, h:mm:ss a z,d/M/yy\\, h:mm:ss a zzzz,d MMM y\\, h:mm a,d MMM y\\, h:mm:ss a,d MMM y\\, h:mm:ss a z,d MMM y\\, h:mm:ss a zzzz,d MMMM y\\, h:mm a,d MMMM y\\, h:mm:ss a,d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,EEEE\\, d MMMM y\\, h:mm a,EEEE\\, d MMMM y\\, h:mm:ss a,EEEE\\, d MMMM y 'at' h:mm:ss a z,EEEE\\, d MMMM y 'at' h:mm:ss a zzzz,h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz,1,en-NZ,d/MM/yy,d/MM/y,d MMMM y,EEEE\\, d MMMM y,d/MM/yy\\, h:mm a,d/MM/yy\\, h:mm:ss a,d/MM/yy\\, h:mm:ss a z,d/MM/yy\\, h:mm:ss a zzzz,d/MM/y\\, h:mm a,d/MM/y\\, h:mm:ss a,d/MM/y\\, h:mm:ss a z,d/MM/y\\, h:mm:ss a zzzz,d MMMM y\\, h:mm a,d MMMM y\\, h:mm:ss a,d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,EEEE\\, d MMMM y\\, h:mm a,EEEE\\, d MMMM y\\, h:mm:ss a,EEEE\\, d MMMM y 'at' h:mm:ss a z,EEEE\\, d MMMM y 'at' h:mm:ss a zzzz,h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz");
+                        "2,1,en-AU,d/M/yy,d MMM y,d MMMM y,\"EEEE, d MMMM y\",\"d/M/yy, h:mm a\",\"d/M/yy, h:mm:ss a\",\"d/M/yy, h:mm:ss a z\",\"d/M/yy, h:mm:ss a zzzz\",\"d MMM y, h:mm a\",\"d MMM y, h:mm:ss a\",\"d MMM y, h:mm:ss a z\",\"d MMM y, h:mm:ss a zzzz\",\"d MMMM y, h:mm a\",\"d MMMM y, h:mm:ss a\",d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,\"EEEE, d MMMM y, h:mm a\",\"EEEE, d MMMM y, h:mm:ss a\",\"EEEE, d MMMM y 'at' h:mm:ss a z\",\"EEEE, d MMMM y 'at' h:mm:ss a zzzz\",h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz,1,en-NZ,d/MM/yy,d/MM/y,d MMMM y,\"EEEE, d MMMM y\",\"d/MM/yy, h:mm a\",\"d/MM/yy, h:mm:ss a\",\"d/MM/yy, h:mm:ss a z\",\"d/MM/yy, h:mm:ss a zzzz\",\"d/MM/y, h:mm a\",\"d/MM/y, h:mm:ss a\",\"d/MM/y, h:mm:ss a z\",\"d/MM/y, h:mm:ss a zzzz\",\"d MMMM y, h:mm a\",\"d MMMM y, h:mm:ss a\",d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,\"EEEE, d MMMM y, h:mm a\",\"EEEE, d MMMM y, h:mm:ss a\",\"EEEE, d MMMM y 'at' h:mm:ss a z\",\"EEEE, d MMMM y 'at' h:mm:ss a zzzz\",h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz"
+        );
     }
 
     @Test
@@ -226,7 +230,8 @@ public final class DateFormatProviderToolTest extends ProviderToolTestCase<DateF
 
     @Test
     public void testENAUFRFR() throws IOException {
-        this.generateAndCheck("en-AU,fr-FR",
+        this.generateAndCheck(
+                "en-AU,fr-FR",
                 "// locales=en-AU\n" +
                         "// \n" +
                         "//   DateInstance SHORT pattern=d/M/yy\n" +
@@ -281,7 +286,8 @@ public final class DateFormatProviderToolTest extends ProviderToolTestCase<DateF
                         "//   TimeInstance FULL pattern=HH:mm:ss zzzz\n" +
                         "\n" +
                         "\n" +
-                        "2,1,en-AU,d/M/yy,d MMM y,d MMMM y,EEEE\\, d MMMM y,d/M/yy\\, h:mm a,d/M/yy\\, h:mm:ss a,d/M/yy\\, h:mm:ss a z,d/M/yy\\, h:mm:ss a zzzz,d MMM y\\, h:mm a,d MMM y\\, h:mm:ss a,d MMM y\\, h:mm:ss a z,d MMM y\\, h:mm:ss a zzzz,d MMMM y\\, h:mm a,d MMMM y\\, h:mm:ss a,d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,EEEE\\, d MMMM y\\, h:mm a,EEEE\\, d MMMM y\\, h:mm:ss a,EEEE\\, d MMMM y 'at' h:mm:ss a z,EEEE\\, d MMMM y 'at' h:mm:ss a zzzz,h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz,1,fr-FR,dd/MM/y,d MMM y,d MMMM y,EEEE d MMMM y,dd/MM/y HH:mm,dd/MM/y HH:mm:ss,dd/MM/y HH:mm:ss z,dd/MM/y HH:mm:ss zzzz,d MMM y HH:mm,d MMM y 'à' HH:mm:ss,d MMM y 'à' HH:mm:ss z,d MMM y 'à' HH:mm:ss zzzz,d MMMM y HH:mm,d MMMM y 'à' HH:mm:ss,d MMMM y 'à' HH:mm:ss z,d MMMM y 'à' HH:mm:ss zzzz,EEEE d MMMM y HH:mm,EEEE d MMMM y 'à' HH:mm:ss,EEEE d MMMM y 'à' HH:mm:ss z,EEEE d MMMM y 'à' HH:mm:ss zzzz,HH:mm,HH:mm:ss,HH:mm:ss z,HH:mm:ss zzzz");
+                        "2,1,en-AU,d/M/yy,d MMM y,d MMMM y,\"EEEE, d MMMM y\",\"d/M/yy, h:mm a\",\"d/M/yy, h:mm:ss a\",\"d/M/yy, h:mm:ss a z\",\"d/M/yy, h:mm:ss a zzzz\",\"d MMM y, h:mm a\",\"d MMM y, h:mm:ss a\",\"d MMM y, h:mm:ss a z\",\"d MMM y, h:mm:ss a zzzz\",\"d MMMM y, h:mm a\",\"d MMMM y, h:mm:ss a\",d MMMM y 'at' h:mm:ss a z,d MMMM y 'at' h:mm:ss a zzzz,\"EEEE, d MMMM y, h:mm a\",\"EEEE, d MMMM y, h:mm:ss a\",\"EEEE, d MMMM y 'at' h:mm:ss a z\",\"EEEE, d MMMM y 'at' h:mm:ss a zzzz\",h:mm a,h:mm:ss a,h:mm:ss a z,h:mm:ss a zzzz,1,fr-FR,dd/MM/y,d MMM y,d MMMM y,EEEE d MMMM y,dd/MM/y HH:mm,dd/MM/y HH:mm:ss,dd/MM/y HH:mm:ss z,dd/MM/y HH:mm:ss zzzz,d MMM y HH:mm,d MMM y 'à' HH:mm:ss,d MMM y 'à' HH:mm:ss z,d MMM y 'à' HH:mm:ss zzzz,d MMMM y HH:mm,d MMMM y 'à' HH:mm:ss,d MMMM y 'à' HH:mm:ss z,d MMMM y 'à' HH:mm:ss zzzz,EEEE d MMMM y HH:mm,EEEE d MMMM y 'à' HH:mm:ss,EEEE d MMMM y 'à' HH:mm:ss z,EEEE d MMMM y 'à' HH:mm:ss zzzz,HH:mm,HH:mm:ss,HH:mm:ss z,HH:mm:ss zzzz"
+        );
     }
 
     @Test
